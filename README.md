@@ -1,4 +1,4 @@
-# Deep3D-DTA: 3D Structure-Aware Drug-Target Affinity Prediction
+# Deep3D-DTA: A Deep-Learning Framework for Predicting Binding Affinity by Leveraging 3D Structural Representations of Drug and Target
 
 🧬 A deep learning framework based on 3D molecular structures, graph neural networks, and attention mechanisms for predicting binding affinity between drugs and protein targets.
 
