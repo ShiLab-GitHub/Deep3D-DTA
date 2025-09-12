@@ -30,7 +30,7 @@ Please download the corresponding model files locally according to the links for
 
 ```bash
 # Run data preprocessing
-python data_processing.py
+python data_preprocessing.py
 
 # Download PDB structure files (optional)
 python pdb_downloader.py
@@ -40,7 +40,7 @@ python pdb_downloader.py
 
 ```bash
 # Start training
-python main_train.py
+python main.py
 ```
 
 
